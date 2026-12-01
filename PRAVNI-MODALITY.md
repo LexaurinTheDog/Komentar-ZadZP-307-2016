@@ -1,0 +1,118 @@
+# Právní modality — Komentář k vyhlášce č. 307/2016 Sb., o žádostech podle zákona o pojišťovnictví
+
+<!-- LOCAL-PRAVNI-MODALITY-GENERATED -->
+
+> Právní modality jsou základní normativní způsoby, jimiž právo působí na chování adresátů: přikazuje, zakazuje, dovoluje, zmocňuje, přiznává oprávnění, ukládá povinnosti a někdy také stabilizuje skutkový či právní stav domněnkou nebo fikcí. Tento dokument mapuje modality napříč komentovaným předpisem. **Metoda:** klasifikace byla provedena výhradně z lokálního doslovného znění vyhlášky citovaného v kapitolách [01-uvod-povoleni.md](01-uvod-povoleni.md) a [02-zmeny-ucast-premeny-zaverecna.md](02-zmeny-ucast-premeny-zaverecna.md); každý fragment odkazuje na příslušné ustanovení. Několik zákonných konstrukcí, které vyhláška sama neobsahuje, ale na které její žádosti bezprostředně navazují (zákaz posuzování ekonomických potřeb trhu, nepřípustné přeměny, fikce schválení, domněnka ovládání), je citováno z výkladu kapitol a výslovně tak označeno. Odkaz do e-Sbírky slouží pouze k ověření identity a aktuálního veřejného znění téhož ustanovení, nikoli jako další obsahový zdroj. Hodnotové souvislosti shrnuje [ZASADY.md](ZASADY.md).
+
+**Oficiální znění komentovaného předpisu:** [307/2016 Sb.](https://e-sbirka.gov.cz/sb/2016/307)
+
+Výběr obsahuje 37 reprezentativních fragmentů zachycených napříč vyhláškou; zachyceny jsou zejména příkazy, zákazy, dovolení, zmocnění, oprávnění a povinnosti, jakož i definiční konstrukce, fikce a účinkové konstrukce. Jde o mapu normativních signálů, nikoli o náhradu výkladu celé věty: konečnou kvalifikaci vždy určuje adresát, hypotéza, právní následek a systematický kontext ustanovení.
+
+## Teorie právních modalit
+
+Nauka rozlišuje **objektivní modality právní regulace** — tedy způsoby, jimiž objektivní právo normuje chování adresátů:
+
+- **příkaz** („musí“, „je povinen“ a v legislativně obvyklém tvaru i prostý indikativ, kterým se adresátovi ukládá aktivní jednání — „přiloží“, „se předkládají“, „vždy zahrnuje“, a zejména konstrukce „náležitostmi žádosti … jsou“) ukládá aktivní chování; u procesního předpisu je jeho nesplnění typicky vadou žádosti podle § 45 odst. 2 správního řádu;
+- **zákaz** („nesmí“, „nelze“, „neumožňuje“, „se nepřikládá“) vyžaduje zdržení se určitého jednání nebo vylučuje určitý právní postup či použití jinak platného pravidla; ve vyhlášce má zpravidla podobu negativního požadavku na doklad nebo výslovného vyloučení přejaté náležitosti;
+- **dovolení** („může“, „nemusí“, „nebo“, „případně“, „není-li možné“) otevírá prostor volby, popřípadě stanoví, že určité jednání je přípustné za stanovených podmínek; ve vyhlášce jde typicky o alternativní doklady a úlevy v dokazování;
+- **zmocnění** je kompetenční norma: neurčuje jen chování adresáta, ale zakládá nebo předpokládá pravomoc orgánu autoritativně jednat. Ve vyhlášce se projevuje dvojím způsobem — jako výkon zákonných zmocnění ČNB podle zákona o pojišťovnictví a jako odkaz na pravomoc jiných orgánů (orgánu dohledu státu sídla, příslušného orgánu třetího státu, orgánů žadatele, unijního normotvůrce), jejichž akty se dokládají.
+
+Vedle objektivních modalit stojí **subjektivní modality**: **oprávnění** a **povinnost**. Jsou korelativní — oprávnění žadatele nepředložit určitý doklad (§ 15 odst. 2) zpravidla odpovídá jeho povinnost nepředložení odůvodnit a funkční potřeba České národní banky posoudit úplnost žádosti.
+
+Zvláštní skupinou jsou **domněnky, fikce a účinkové konstrukce**. Vyhláška sama zakládá definiční konstrukce (formule „se rozumí“ v § 2), odkazové fikce, jimiž se katalog náležitostí pojišťovny vztahuje na zajišťovnu (§ 4 a 6), a určení účinnosti (§ 16). Skutečné zákonné fikce a domněnky, na něž žádosti podle vyhlášky navazují (fikce schválení žádosti o kvalifikovanou účast, domněnka ovládání), obsahuje zákon o pojišťovnictví.
+
+## Příkaz
+
+Příkazová modalita ukládá aktivní postup. V komentované vyhlášce se soustřeďuje na katalogy náležitostí jednotlivých žádostí, na povinné přílohy a na formu, v níž se podání předkládá.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [§ 3 odst. 1](https://e-sbirka.gov.cz/sb/2016/307#par_3)<br>[místní znění](01-uvod-povoleni.md) | náležitostmi … jsou | „Náležitostmi žádosti o povolení k provozování pojišťovací činnosti tuzemskou pojišťovnou jsou údaje, doklady a dokumenty týkající se žadatele, rozsahu a zabezpečení činností, osob s klíčovou funkcí a osob s kvalifikovanou účastí.“ | Stanoví čtyři okruhy povinných náležitostí, které zrcadlí podmínky § 13 odst. 6 ZP; shodná konstrukce otevírá každé ustanovení o žádosti (§ 3 až 13). |
+| [§ 3 odst. 2 písm. h)](https://e-sbirka.gov.cz/sb/2016/307#par_3)<br>[místní znění](01-uvod-povoleni.md) | vždy zahrnuje | „který vždy zahrnuje předpokládaný počet pracovníků v rozdělení na příslušné organizační útvary, popis informačního systému, systému účetnictví a systému pro předkládání informací České národní bance“ | Stanoví minimální obsah popisu personálního, technického a organizačního zabezpečení; na tento rozsah odkazují i změnové žádosti (§ 7 písm. f), § 8 písm. e)). |
+| [§ 3 odst. 3 písm. c)](https://e-sbirka.gov.cz/sb/2016/307#par_3)<br>[místní znění](01-uvod-povoleni.md) | přiloží | „k níž žadatel přiloží všechny informace a doklady, na jejichž základě bylo vyhodnocení vhodnosti osoby provedeno“ | Ukládá žadateli zpřístupnit úplný podklad vlastního posouzení vhodnosti osob s klíčovou funkcí, aby je ČNB mohla přezkoumat. |
+| [§ 7 písm. b)](https://e-sbirka.gov.cz/sb/2016/307#par_7)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | (náležitostí je) upravený plán s komentářem | „upravený obchodní plán podle § 3 odst. 2 písm. c) se zapracováním požadované změny rozsahu činnosti s komentářem k údajům v obchodním plánu, které souvisejí se změnou rozsahu činnosti“ | Komentář ke změněným údajům je povinnou součástí náležitosti, nikoli formalitou; obdobně § 8 písm. b), § 9 písm. e) a § 10 písm. e). |
+| [§ 13 odst. 2](https://e-sbirka.gov.cz/sb/2016/307#par_13)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | sepsaný ve formě notářského zápisu | „projekt změny právní formy podle zákona upravujícího přeměny2) sepsaný ve formě notářského zápisu ve znění uloženém ve sbírce listin obchodního rejstříku“ | Předepisuje jedinou náležitost žádosti o změnu právní formy a její podobu; vztah k formálním požadavkům zákona o přeměnách je výkladovou otázkou. |
+| [§ 14](https://e-sbirka.gov.cz/sb/2016/307#par_14)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | se předkládají | „se předkládají ve formátu Portable Document Format (přípona pdf)“ | Stanoví jednotný datový formát pro všechny žádosti podle vyhlášky a pro žádosti a návrhy převodu kmene podle § 103 a 106 ZP. |
+
+## Zákaz
+
+Zákazová modalita vymezuje hranici nepřípustného jednání. Ve vyhlášce se projevuje negativním požadavkem na doklad (účet, s nímž nelze volně nakládat; formát, který neumožňuje změnu obsahu) a výslovným vyloučením přejatých náležitostí. Poslední dva řádky citují výklad kapitol k zákonným zákazům, na které vyhláška navazuje.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [§ 5 odst. 3 písm. c)](https://e-sbirka.gov.cz/sb/2016/307#par_5)<br>[místní znění](01-uvod-povoleni.md) | nelze nakládat | „ze které bude zřejmé, že s účtem nelze nakládat bez souhlasu České národní banky“ | Požaduje smluvní vyloučení volných dispozic s jistinným účtem pobočky; bez tohoto omezení nelze doložit ani vložení jistiny podle písm. d). |
+| [§ 14](https://e-sbirka.gov.cz/sb/2016/307#par_14)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | neumožňuje | „který neumožňuje změnu obsahu“ | Vylučuje upravitelné formáty i tam, kde je výjimečně připuštěn jiný formát než pdf; chrání integritu podání. |
+| [§ 4](https://e-sbirka.gov.cz/sb/2016/307#par_4)<br>[místní znění](01-uvod-povoleni.md) | se nepřikládá | „dokument podle § 3 odst. 2 písm. e) se k žádosti nepřikládá“ | Vylučuje z přejatého katalogu seznam škodních zástupců, protože zajišťovna pojištění odpovědnosti z provozu vozidel neprovozuje. |
+| [§ 6](https://e-sbirka.gov.cz/sb/2016/307#par_6)<br>[místní znění](01-uvod-povoleni.md) | se nepřikládají | „údaje a dokumenty podle § 5 odst. 2 písm. j) a odst. 3 písm. h) se k žádosti nepřikládají“ | Vylučuje u zajišťovny z třetího státu údaje o zvýhodnění podle § 35 ZP a seznam škodních zástupců; jejich předložení je nadbytečné, nikoli vadou. |
+| [§ 4 odst. 4 ZP](https://e-sbirka.gov.cz/sb/2009/277#par_4)<br>[výklad, úvod kap. 1](01-uvod-povoleni.md) | nesmí být posuzována | „Žádost o povolení nesmí být posuzována s ohledem na ekonomické potřeby trhu“ | Zákonný zákaz testu ekonomické potřeby; ČNB nesmí odmítnout povolení z důvodů, které zákon nezná, a vyhláška nesmí takové hledisko zavádět. |
+| [§ 122 odst. 3 ZP](https://e-sbirka.gov.cz/sb/2009/277#par_122)<br>[výklad k § 13](02-zmeny-ucast-premeny-zaverecna.md) | nepřípustné jsou | „Nepřípustné jsou fúze s osobou, která není pojišťovnou nebo zajišťovnou, převod jmění takové osoby na pojišťovnu nebo zajišťovnu a rozdělení se vznikem takové osoby nebo sloučením s ní (§ 122 odst. 3 ZP).“ | Zákonný zákaz určitých přeměn; náležitosti § 13 odst. 1 písm. a) a b) vyhlášky slouží k ověření, že přeměna do zakázaného okruhu nespadá. |
+
+## Dovolení
+
+Dovolovací modalita vytváří prostor volby. Ve vyhlášce se objevuje zejména jako alternativa mezi doklady (výpis nebo informace o návrhu na zápis, povolení nebo prohlášení, zpráva nebo souhlas s upuštěním) a jako úleva v dokazování.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [§ 15 odst. 2](https://e-sbirka.gov.cz/sb/2016/307#par_15)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | nemusí předkládat | „Žadatel nemusí předkládat údaje nebo doklady vyžadované touto vyhláškou, jsou-li v aktuální podobě veřejně dostupné v informačních systémech veřejné správy“ | Dovoluje nepředložit údaje dostupné ve veřejné správě; úleva je vázána na aktuálnost údaje a na odůvodnění (věta druhá). |
+| [§ 14](https://e-sbirka.gov.cz/sb/2016/307#par_14)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | není-li možné jej použít | „není-li možné jej použít, v jiném datovém formátu běžně používaném v elektronickém styku“ | Podmíněně dovoluje jiný formát než pdf; výjimka je vázána na objektivní nemožnost, nikoli na pohodlí žadatele. |
+| [§ 9 písm. d)](https://e-sbirka.gov.cz/sb/2016/307#par_9)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | nebo prohlášení | „povolení k činnosti pojišťovny z třetího státu vydané orgánem dohledu sídla žadatele nebo prohlášení žadatele, že nedošlo ke změně tohoto povolení oproti stavu při podání žádosti o povolení k provozování pojišťovací činnosti“ | Dovoluje nahradit aktuální povolení státu sídla prohlášením o jeho nezměněnosti; obdobně § 10 písm. d). Úleva nese riziko odpovědnosti za nepravdivý údaj. |
+| [§ 13 odst. 1 písm. d)](https://e-sbirka.gov.cz/sb/2016/307#par_13)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | případně souhlasy s upuštěním | „společné zprávy statutárních orgánů nebo zprávy statutárních orgánů zúčastněných společností o přeměně, případně souhlasy s upuštěním od jejich zpracování“ | Respektuje korporátní volbu podle zákona o přeměnách; souhlas s upuštěním od zprávy ji jako náležitost plně nahrazuje (obdobně písm. e) u znalecké zprávy). |
+| [§ 2 písm. a)](https://e-sbirka.gov.cz/sb/2016/307#par_2)<br>[místní znění](01-uvod-povoleni.md) | případně | „případně informace o podaném návrhu na zápis do příslušné evidence, který nebyl ke dni podání žádosti proveden“ | Dovoluje doložit oprávnění k podnikání i informací o dosud neprovedeném zápisu; zmírňuje riziko neaktuálnosti rejstříku. |
+| [§ 13 odst. 1 písm. c)](https://e-sbirka.gov.cz/sb/2016/307#par_13)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | pokud … nejsou již obsaženy | „pokud tyto informace nejsou již obsaženy v jiných předkládaných dokumentech“ | Dovoluje nepředkládat podnikatelský projekt přeměny duplicitně, je-li jeho obsah v jiných podkladech; obdobně písm. k) u dokumentů k převodu kmene. |
+
+## Zmocnění
+
+Zmocnění je kompetenční modalita. Ve vyhlášce jde jednak o výkon zákonných zmocnění ČNB (úvodní věta, § 1), jednak o odkazy na pravomoc jiných orgánů, jejichž akty žadatel dokládá — orgánu třetího státu, orgánu dohledu státu sídla, příslušného orgánu žadatele a unijního normotvůrce.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [úvodní věta](https://e-sbirka.gov.cz/sb/2016/307)<br>[výklad, úvod kap. 1](01-uvod-povoleni.md) | se opírá o zmocnění | „Úvodní věta vyhlášky se opírá o § 136 odst. 1 ZP ve znění zákona č. 304/2016 Sb. a o zmocnění v § 13 odst. 5, § 19 odst. 3, § 24 odst. 3, § 32 odst. 4, § 34a odst. 3, § 36 odst. 5, § 40 odst. 1, § 42 odst. 3, § 47 odst. 2, § 104 odst. 6, § 107 odst. 6 a § 122 odst. 2 ZP.“ | Zakládá normotvornou pravomoc ČNB a zároveň vymezuje její meze: každé ustanovení vyhlášky musí mít oporu v některém z vyjmenovaných zmocnění (čl. 79 odst. 3 Ústavy). |
+| [§ 1](https://e-sbirka.gov.cz/sb/2016/307#par_1)<br>[místní znění](01-uvod-povoleni.md) | stanoví | „Tato vyhláška stanoví náležitosti žádostí, formáty a další technické náležitosti žádostí“ | Výkon zmocnění přesně v rozsahu zákonné formule (náležitosti, formáty, technické náležitosti); hmotné podmínky, lhůty a průběh řízení zůstávají zákonu. |
+| [§ 5 odst. 2 písm. c)](https://e-sbirka.gov.cz/sb/2016/307#par_5)<br>[místní znění](01-uvod-povoleni.md) | vydané příslušným orgánem | „povolení k činnosti žadatele vydané příslušným orgánem třetího státu s uvedením rozsahu povolené činnosti“ | Předpokládá pravomoc orgánu třetího státu; požadovaný rozsah v České republice nesmí být v rozporu s oprávněním podle práva státu sídla (§ 32 odst. 6 písm. b) ZP). |
+| [§ 5 odst. 2 písm. i)](https://e-sbirka.gov.cz/sb/2016/307#par_5)<br>[místní znění](01-uvod-povoleni.md) | stanovisko orgánu dohledu | „stanovisko orgánu dohledu státu sídla žadatele k záměru této osoby zřídit pobočku v České republice“ | Zapojuje domovský orgán dohledu do řízení o povolení pobočky; navazuje na oprávnění ČNB vyžádat si informace přímo od tohoto orgánu (§ 32 odst. 5 ZP). |
+| [§ 9 písm. c)](https://e-sbirka.gov.cz/sb/2016/307#par_9)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | rozhodnutí příslušného orgánu | „rozhodnutí příslušného orgánu žadatele změnit rozsah povolené činnosti pobočky pojišťovny z třetího státu v České republice“ | Odkazuje na vnitřní kompetenci orgánů žadatele, určenou právem státu sídla; pobočka sama právní osobnost nemá. |
+| [§ 3 odst. 3 písm. c)](https://e-sbirka.gov.cz/sb/2016/307#par_3)<br>[místní znění](01-uvod-povoleni.md) | podle přímo použitelného předpisu | „podle přímo použitelného předpisu Evropské unie doplňujícího směrnici Evropského parlamentu a Rady 2009/138/ES1)“ | Svěřuje obsahové měřítko důvěryhodnosti a způsobilosti osob s klíčovou funkcí unijnímu předpisu (pozn. 1: čl. 273 nařízení (EU) 2015/35); vyhláška upravuje jen důkazní rámec. |
+
+## Oprávnění a povinnost
+
+Subjektivní modality popisují právní postavení konkrétních subjektů. Povinnost je zde typicky vyjádřena přímým indikativem (uvede, odůvodní, doloží, zavazuje se), oprávnění formulí „nemusí“; obě se ve vyhlášce zpravidla vyskytují ve dvojici „úleva — odůvodnění“.
+
+| Ustanovení a pramen | Modalita | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|---|
+| [§ 15 odst. 1](https://e-sbirka.gov.cz/sb/2016/307#par_15)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | povinnost | uvede, odůvodní, doloží | „uvede žadatel tuto skutečnost v žádosti, nepředložení náležitosti odůvodní a důvody přiměřeně doloží“ | Trojí povinnost žadatele, který nepředkládá náležitost vyloučenou povahou věci; neplatí, jsou-li důvody zjevné. |
+| [§ 15 odst. 2](https://e-sbirka.gov.cz/sb/2016/307#par_15)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | oprávnění | nemusí (má-li je ČNB) | „má-li je Česká národní banka v aktuální podobě k dispozici“ | Přiznává žadateli oprávnění odkázat na podklady, které ČNB již má (například z původní žádosti o povolení); riziko neaktuálnosti nese žadatel. |
+| [§ 15 odst. 2](https://e-sbirka.gov.cz/sb/2016/307#par_15)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | povinnost | odůvodní | „Nepředložení těchto údajů nebo dokladů žadatel odůvodní.“ | Korelát oprávnění podle věty první; odůvodnění má označit zdroj údaje, aby jej ČNB mohla bez dalšího ověřit. |
+| [§ 5 odst. 3 písm. e)](https://e-sbirka.gov.cz/sb/2016/307#par_5)<br>[místní znění](01-uvod-povoleni.md) | povinnost | zavazuje se | „prohlášení žadatele, kterým se zavazuje krýt solventnostní kapitálový požadavek podle § 73 zákona a minimální kapitálový požadavek podle § 79 a 79a zákona“ | Zakládá závazek pojišťovny z třetího státu krýt kapitálové požadavky pro činnost pobočky (§ 32 odst. 6 písm. f) ZP). |
+| [§ 32 odst. 5 ZP](https://e-sbirka.gov.cz/sb/2009/277#par_32)<br>[výklad k § 5](01-uvod-povoleni.md) | povinnost | je žadatel povinen | „je žadatel povinen na žádost ČNB zabezpečit získání potřebných informací od tohoto orgánu (§ 32 odst. 5 věta druhá ZP)“ | Zákonná povinnost součinnosti žadatele vůči ČNB, nevyplývá-li výměna informací s domovským orgánem dohledu z mezinárodních smluv. |
+| [§ 12 odst. 2 písm. d)](https://e-sbirka.gov.cz/sb/2016/307#par_12)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | povinnost (korelát součinnosti) | zpráva tuzemské pojišťovny | „zpráva tuzemské pojišťovny nebo tuzemské zajišťovny o výsledcích vyhodnocení vhodnosti navrhované osoby s klíčovou funkcí podle § 3 odst. 3 písm. c)“ | Náležitost žádosti nabyvatele, kterou zpracovává cílová instituce; žadatel je odkázán na její součinnost (srov. § 7a odst. 4 ZP). |
+
+## Domněnky, fikce a účinkové konstrukce
+
+Tyto konstrukce nejsou modalitou chování v úzkém smyslu, ale určují, jak se pro účely vyhlášky vymezují soubory dokladů, jak dosahuje katalog náležitostí na obdobné případy a kdy nastávají právní účinky. Poslední tři řádky citují výklad kapitol k zákonným konstrukcím, na které žádosti podle vyhlášky navazují — vyhláška sama zákonnou fikci ani domněnku nestanoví.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [§ 2](https://e-sbirka.gov.cz/sb/2016/307#par_2)<br>[místní znění](01-uvod-povoleni.md) | se rozumí | „Pro účely této vyhlášky se rozumí“ | Definiční konstrukce zavádějící devět legislativních zkratek souborů údajů a dokladů; definice samy povinnost nezakládají, náležitostí se stávají odkazem v § 3 až 13. |
+| [§ 4](https://e-sbirka.gov.cz/sb/2016/307#par_4)<br>[místní znění](01-uvod-povoleni.md) | se rozumí pro účely této žádosti | „tam, kde se uvádí tuzemská pojišťovna, se rozumí pro účely této žádosti založená tuzemská zajišťovna“ | Odkazová fikce, kterou se katalog § 3 odst. 2 až 4 vztahuje na zajišťovnu; doplňují ji tři výslovné odchylky (plán podle § 37 ZP, kapitál podle § 39 ZP, bez škodních zástupců). |
+| [§ 6](https://e-sbirka.gov.cz/sb/2016/307#par_6)<br>[místní znění](01-uvod-povoleni.md) | se rozumí pro účely této žádosti | „tam, kde se uvádí pojišťovna z třetího státu, se rozumí pro účely této žádosti zajišťovna z třetího státu“ | Obdobná fikce pro pobočku zajišťovny z třetího státu s odchylkami podle § 37 a § 48 odst. 1 písm. e) ZP. |
+| [§ 16](https://e-sbirka.gov.cz/sb/2016/307#par_16)<br>[místní znění](02-zmeny-ucast-premeny-zaverecna.md) | nabývá účinnosti | „Tato vyhláška nabývá účinnosti dnem jejího vyhlášení.“ | Okamžitá účinnost bez legisvakance; vyhláška neobsahuje přechodná ustanovení a pro praxi je rozhodující aktuální konsolidace. |
+| [§ 25 odst. 5 a § 43 odst. 5 ZP](https://e-sbirka.gov.cz/sb/2009/277#par_25)<br>[výklad k § 12](02-zmeny-ucast-premeny-zaverecna.md) | považuje se za schválenou (fikce) | „Nerozhodne-li ČNB včas, považuje se žádost za schválenou (§ 25 odst. 5, § 43 odst. 5 ZP).“ | Zákonná fikce schválení žádosti o souhlas s kvalifikovanou účastí; úplnost náležitostí podle § 12 vyhlášky proto rozhoduje o počátku lhůty, po jejímž uplynutí fikce nastává. |
+| [§ 3 odst. 3 ZP](https://e-sbirka.gov.cz/sb/2009/277#par_3)<br>[výklad k § 12](02-zmeny-ucast-premeny-zaverecna.md) | vyvratitelná domněnka | „Ovládající osobu vymezuje § 3 odst. 3 ZP, včetně vyvratitelné domněnky ovládání při 40 % hlasovacích práv.“ | Zákonná domněnka ovládání, od níž se odvíjí povinnost žádat o souhlas k ovládnutí a náležitost § 12 odst. 1 písm. e) vyhlášky. |
+| [§ 112 odst. 1 zákona č. 250/2016 Sb.](https://e-sbirka.gov.cz/sb/2016/250#par_112)<br>[výklad k § 2](01-uvod-povoleni.md) | hledí se jako na přestupky | „podle § 112 odst. 1 zákona č. 250/2016 Sb. se na dosavadní jiné správní delikty (s výjimkou disciplinárních) hledí jako na přestupky“ | Zákonná fikce, jíž se překonává zastaralý pojem správního deliktu v § 2 písm. b) bodu 1 vyhlášky: údaje o dosavadní činnosti zahrnují i sankce za přestupky. |
+
+## Modality v systému předpisu
+
+V místním znění jsou zachyceny zejména tyto vrstvy: Příkaz, Zákaz, Dovolení, Zmocnění, Oprávnění a povinnost, Domněnky, fikce a účinkové konstrukce. Modality je třeba číst společně: příkazy určují katalogy povinných náležitostí jednotlivých žádostí a formát podání, zákazy stanoví negativní požadavky na doklady (jistinný účet bez volných dispozic, neměnný formát) a vylučují přejaté náležitosti tam, kde neodpovídají povaze žadatele, dovolení otevírají alternativní doklady a úlevy v dokazování, zmocnění ukotvují vyhlášku v dílčích zmocněních zákona o pojišťovnictví a odkazují na pravomoc orgánů, jejichž akty se dokládají, a definiční a odkazové konstrukce umožňují úsporně vztáhnout katalog pojišťovny na zajišťovnu. Typickou vazbou celé vyhlášky je dvojice úleva a odůvodnění: kde vyhláška dovoluje doklad nepředložit, ukládá zároveň povinnost to odůvodnit, a zákonnou podmínku, k níž náležitost směřuje, ponechává nedotčenou.
+
+Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativní výraz. Rozhodující je jeho funkce v systému předpisu, zákonná podmínka zákona o pojišťovnictví, k jejímuž prokázání náležitost slouží, adresát normy a vazba na zásady shrnuté v [ZASADY.md](ZASADY.md).
+
+## Přehledová tabulka modalit
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+|---|---|---|
+| Příkaz | náležitostmi … jsou; vždy zahrnuje; přiloží; sepsaný ve formě notářského zápisu; se předkládají | § 3 odst. 1; § 3 odst. 2 písm. h); § 3 odst. 3 písm. c); § 7 písm. b); § 13 odst. 2; § 14 |
+| Zákaz | nelze nakládat; neumožňuje; se nepřikládá; nesmí být posuzována (ZP); nepřípustné jsou (ZP) | § 5 odst. 3 písm. c); § 14; § 4; § 6; § 4 odst. 4 a § 122 odst. 3 ZP |
+| Dovolení | nemusí předkládat; není-li možné jej použít; nebo prohlášení; případně souhlasy s upuštěním; případně | § 15 odst. 2; § 14; § 9 písm. d); § 13 odst. 1 písm. c) a d); § 2 písm. a) |
+| Zmocnění | se opírá o zmocnění; stanoví; vydané příslušným orgánem; stanovisko orgánu dohledu; podle přímo použitelného předpisu | úvodní věta; § 1; § 5 odst. 2 písm. c) a i); § 9 písm. c); § 3 odst. 3 písm. c) |
+| Oprávnění a povinnost | uvede, odůvodní, doloží; nemusí; zavazuje se; je žadatel povinen (ZP) | § 15 odst. 1 a 2; § 5 odst. 3 písm. e); § 12 odst. 2 písm. d); § 32 odst. 5 ZP |
+| Domněnky, fikce a účinkové konstrukce | se rozumí; se rozumí pro účely této žádosti; nabývá účinnosti; považuje se za schválenou (ZP); hledí se jako na přestupky | § 2; § 4; § 6; § 16; § 3 odst. 3, § 25 odst. 5 a § 43 odst. 5 ZP; § 112 odst. 1 zákona č. 250/2016 Sb. |
